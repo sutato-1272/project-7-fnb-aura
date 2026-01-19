@@ -223,20 +223,23 @@
 
     <section id="location" class="py-32 container mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div class="bento-card p-2 text-center h-[450px]">
+            <div class="bento-card p-2 text-center h-[350px] md:h-[450px] relative overflow-hidden">
                 <iframe 
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15864.716909516854!2d106.704859!3d-6.24009405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88ed343af45fc195%3A0x98e5b8eaad8e2564!2sCiledugPromo.biz.id%20%7C%20Layanan%20Bisnis%20%26%20Pemasaran!5e0!3m2!1sid!2sid!4v1768642599691!5m2!1sid!2sid" 
                     width="100%" 
                     height="100%" 
-                    style="border:0; filter: invert(90%) hue-rotate(180deg); border-radius: 24px;" 
+                    style="border:0; filter: invert(90%) hue-rotate(180deg); -webkit-filter: invert(90%) hue-rotate(180deg); border-radius: 20px;" 
                     allowfullscreen="" 
                     loading="lazy" 
                     referrerpolicy="no-referrer-when-downgrade">
                 </iframe>
+                
+                <div class="absolute inset-0 pointer-events-none rounded-[20px] ring-1 ring-white/10"></div>
             </div>
+
             <div class="px-6">
-                <h2 class="text-4xl font-black italic mb-8 uppercase">Visit Our <span class="text-orange-500">Sanctuary.</span></h2>
-                <div class="space-y-8">
+                <h2 class="text-4xl font-black italic mb-8 uppercase text-center md:text-left">Visit Our <span class="text-orange-500">Sanctuary.</span></h2>
+                <div class="space-y-8 text-center md:text-left">
                     <div>
                         <h4 class="text-orange-500 font-bold text-xs uppercase tracking-widest mb-2">Address</h4>
                         <p class="text-gray-300 text-lg font-light">Jl. Raden Patah, Ciledug - Tangerang Selatan.</p>
@@ -245,7 +248,7 @@
                         <h4 class="text-orange-500 font-bold text-xs uppercase tracking-widest mb-2">Open Hours</h4>
                         <p class="text-gray-300 text-lg font-light">Monday - Sunday: 10:00 AM - 11:00 PM</p>
                     </div>
-                    <div class="pt-6">
+                    <div class="pt-6 flex justify-center md:justify-start">
                         <a href="https://wa.me/6285283212205?text=Halo%20Admin,%20mohon%20share%20location%20tepatnya" target="_blank" class="aura-btn-glow">
                             <div class="content">DAPATKAN ARAH JALAN</div>
                         </a>
